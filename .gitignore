@@ -1,3 +1,4 @@
 assets/*
 .vscode/*
 .claude/*
+training_checkpoints/*
